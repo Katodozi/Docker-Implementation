@@ -1,0 +1,5 @@
+django
+djangorestframework
+pymongo
+dnspython
+django-cors-headers
